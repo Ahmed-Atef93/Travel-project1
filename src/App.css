@@ -123,4 +123,44 @@ nav h1{
     font-weight: bold;
 }
 
+/* footer style */
 
+.footer {
+  background: linear-gradient(to right, #000000, #434343);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+}
+
+.footer h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.social-icons {
+  margin: 15px 0;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff9800;
+  transform: scale(1.2);
+}
+
+.copy {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ccc;
+}

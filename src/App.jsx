@@ -1,12 +1,12 @@
 import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar/Navbar'
+import Footer from './components/Footer/Footer'
 import Home from './components/Home/Home'
 import Egypt from './components/Egypt/Egypt'
 import France from './components/France/France'
 import Japan from './components/Japan/Japan'
 import Usa from './components/Usa/Usa'
 import Brazil from './components/Brazil/Brazil'
-import Footer from './components/Footer/Footer'
 import Weather from './components/Weather/Weather'
 import Contact from './components/Contact/Contact'
 
@@ -30,6 +30,7 @@ function App() {
         <Route path='/Contact' element={<Contact/>}></Route>
 
       </Routes>
+      <Footer />
     </>
   )
 }
